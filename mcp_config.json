@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "connect": {
+      "url": "https://connect.usefantasy.app/mcp",
+      "oauth": {
+        "clientId": "tpc_4v7ZBegDxNK4rpFKg5TZxf"
+      }
+    }
+  }
+}

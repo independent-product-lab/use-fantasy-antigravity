@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "use-fantasy",
+  "version": "0.1.1",
+  "description": "Check your Sleeper or ESPN fantasy football lineup against your bench, using league scoring when available. On Sleeper, weigh pickups, drops and matchup decisions.",
+  "author": {
+    "name": "Use Fantasy",
+    "email": "support@usefantasy.app",
+    "url": "https://connect.usefantasy.app"
+  },
+  "homepage": "https://usefantasy.app",
+  "keywords": [
+    "fantasy football",
+    "sleeper",
+    "espn",
+    "start/sit",
+    "lineup",
+    "waivers"
+  ],
+  "displayName": "Use Fantasy",
+  "logo": "assets/use-fantasy-icon-512.png",
+  "suggestedPrompts": [
+    "Is my lineup set? Compare my starters with my bench and flag any changes I need to make before kickoff.",
+    "Who’s worth picking up in my Sleeper league? Who would I drop, or should I hold?",
+    "My FLEX starter is questionable for Monday night. Who can cover, and how long can I wait?"
+  ]
+}
