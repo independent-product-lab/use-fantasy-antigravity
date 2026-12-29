@@ -9,6 +9,7 @@ Use only the authorized Use Fantasy connection for team facts. Match the tools b
 
 ## Choose the team and scope
 
+- Check Live Read separately for each provider. Its switch applies to all teams for that provider. Skip a paused provider and continue with authorized teams. A saved team or permission alone does not verify a fresh roster. After a change in Account, recheck the saved teams and access before a fresh read.
 - For saved teams use `show_fantasy_home`. For account details, a team switch or multi-team review use `get_fantasy_context` without arguments. Follow the setup skill for missing teams, refused access or a return from setup. Respect saved-only requests.
 - Match provider, season, league and team. Resolve ambiguity first. Set `league` to the exact saved key, including the ESPN key from `espn_pilot_teams`. Keep keys private. For a multi-team review evaluate only the requested teams, one at a time. Prioritize deadlines and keep each team's facts separate.
 - Use the matching tool directly. Recheck a changed roster, different league, availability, timing or coverage before relying on earlier facts. Respect retry times and refusals. Never bypass a denial with another tool. Explain what remains unverified.
@@ -17,7 +18,7 @@ Use only the authorized Use Fantasy connection for team facts. Match the tools b
 
 - Use `read_connected_sleeper_team` with `question_type` set to `roster` for roster facts. For two players competing for one current spot use `prepare_sleeper_start_sit` with both names in `players` and a supported `slot` when known. Answer the pair first. If neither is a safe start, check other eligible options.
 - Use `prepare_sleeper_lineup` with only `league` for a full lineup, an open spot, one player, a roster change, timing, injury cover, multiple options or interacting slots. Use it even with two names when a FLEX exchange or a second starter matters. For future weeks give only supported planning guidance.
-- ESPN supports one team for current roster, lineup and start/sit only. Its tools manage their own authorization. Decline unsupported ESPN questions, including pickups, claims and trades, without a lookup. Answer any supported part separately. Never substitute a Sleeper team.
+- ESPN supports current roster, lineup and start/sit only for each connected team. A team number can repeat across leagues. Use the full saved key and recheck after a change. Its tools manage their own authorization. Decline unsupported ESPN questions, including pickups, claims and trades, without a lookup. Answer any supported part separately. Never substitute a Sleeper team.
 
 ## Before recommending a move
 
